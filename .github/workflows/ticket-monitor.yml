@@ -49,3 +49,4 @@ jobs:
             git commit -m "Update monitor state"
             git push
           fi
+          
