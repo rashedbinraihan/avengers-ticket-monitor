@@ -1,4 +1,5 @@
 {
   "alerted": false,
-  "last_status": "not_started"
+  "last_status": "not_detected",
+  "last_changed": "2026-12-15T08:16:55.824562+00:00"
 }
