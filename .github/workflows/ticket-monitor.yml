@@ -1,7 +1,7 @@
 name: Avengers Doomsday Ticket Monitor
 on:
   schedule:
-    - cron: "*/5 * * * *"
+        - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       test_notification:
