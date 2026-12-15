@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       test_notification:
+                MOVIE_TITLE: "Avengers: Endgame Encore"
         description: Send Telegram test
         required: false
         default: "false"
